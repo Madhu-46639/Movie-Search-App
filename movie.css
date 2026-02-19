@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    color: white;
+}
+
+.container {
+    width: 600px;
+    background: #1f2c3a;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #ff4b2b;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.results {
+    margin-top: 20px;
+}
+
+.movie-card {
+    background: #2e3f50;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    text-align: left;
+    animation: fadeIn 0.5s ease;
+}
+
+.movie-card img {
+    width: 120px;
+    float: left;
+    margin-right: 15px;
+    border-radius: 10px;
+}
+
+.movie-card h2 {
+    margin: 0;
+}
+
+.clear {
+    clear: both;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+}
